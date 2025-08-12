@@ -526,6 +526,7 @@ a {
 .footer-form {
   display: flex;
   flex-direction: row;
+  gap: 24px;
 }
 
 .footer-form-text {
@@ -543,7 +544,8 @@ a {
   border-radius: 4px;
   width: 264px;
   height: 40px;
-  background-color: #2e2f42;
+  background-color: transparent;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.15);
   font-weight: 400;
   font-size: 12px;
   line-height: 2;
@@ -592,8 +594,8 @@ a {
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1);
-  visibility: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    visibility 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .backdrop.is-open {
@@ -603,10 +605,10 @@ a {
 }
 
 .modal {
-  position: relative;
+  position: absolute;
   top: 50%;
   left: 50%;
-  padding: 24px;
+  padding: 72px 24px 24px 24px;
   width: 408px;
   min-height: 584px;
   border-radius: 4px;
@@ -627,17 +629,35 @@ a {
   position: absolute;
   top: 24px;
   right: 24px;
+  margin-bottom: 24px;
   cursor: pointer;
   background-color: #e7e9fc;
   border-color: transparent;
   border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 0;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    border 250ms cubic-bezier(0.4, 0, 0.2, 1);
   fill: #2e2f42;
-  margin-bottom: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .modal-close-btn:hover {
   fill: #fff;
-  background-color: #4d5ae5;
+  background-color: #404bbf;
+  border: none;
+}
+
+.modal-close-btn:focus {
+  fill: #fff;
+  background-color: #404bbf;
+  border: none;
+}
+
+.icon {
+  transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .modal-title {
@@ -663,13 +683,13 @@ a {
 
 .form-label-checkbox {
   font-size: 12px;
-  line-height: 1.16667;
+  line-height: 1.17;
   letter-spacing: 0.04em;
   color: #8e8f99;
 }
 
 .form-field-wrapper {
-  margin-bottom: 8px;
+  margin-bottom: 24px;
 }
 
 .form-field-label {
@@ -704,8 +724,8 @@ a {
   font-size: 12px;
   line-height: 1.17;
   letter-spacing: 0.04em;
-  outline: none;
-  transition: border-color 250ms ease;
+  outline: transparent;
+  transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .form-field-text-input:focus {
@@ -723,7 +743,18 @@ a {
   height: 120px;
   resize: none;
   stroke: #2e2f42;
-  outline: none;
+  outline: transparent;
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+  color: rgba(46, 47, 66, 0.4);
+  background-color: transparent;
+  padding: 8px 16px;
+  transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.form-field-textarea:focus {
+  border-color: #4d5ae5;
 }
 
 .form-field-textarea::placeholder {
@@ -738,11 +769,17 @@ a {
   padding: 16px 32px;
   min-width: 169px;
   height: 56px;
-  margin-top: 24px;
+  margin: 0 auto;
   background-color: #4d5ae5;
   border-color: transparent;
   cursor: pointer;
   color: #fff;
+  display: block;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  border: none;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .form-custom-checkbox {
@@ -754,10 +791,14 @@ a {
   margin-right: 8px;
   border-radius: 2px;
   border: 1px solid rgba(46, 47, 66, 0.4);
-  fill: none;
+  fill: transparent;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    border 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 #field-privacy:checked + .form-label-checkbox > .form-custom-checkbox {
-  background-color: #4d5ae5;
+  background-color: #404bbf;
   fill: #f4f4fd;
+  border: none;
 }

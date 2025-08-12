@@ -689,7 +689,11 @@ a {
 }
 
 .form-field-wrapper {
-  margin-bottom: 24px;
+  margin-bottom: 8px;
+}
+
+.form-field-comment-wrapper {
+  margin-bottom: 16px;
 }
 
 .form-field-label {
@@ -711,7 +715,7 @@ a {
   left: 16px;
   top: 50%;
   transform: translateY(-50%);
-  transition: fill 250ms ease;
+  transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .form-field-text-input {
@@ -797,7 +801,7 @@ a {
     fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-#field-privacy:checked + .form-label-checkbox > .form-custom-checkbox {
+#user-privacy:checked + .form-label-checkbox > .form-custom-checkbox {
   background-color: #404bbf;
   fill: #f4f4fd;
   border: none;

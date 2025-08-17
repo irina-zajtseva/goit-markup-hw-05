@@ -520,7 +520,7 @@ a {
 }
 
 .footer-container-form {
-  margin: 0 auto;
+  margin-left: auto;
 }
 
 .footer-form {
@@ -535,7 +535,6 @@ a {
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #fff;
-  margin-left: 80px;
   margin-bottom: 16px;
 }
 
@@ -552,8 +551,14 @@ a {
   letter-spacing: 0.04em;
   color: #fff;
   padding-left: 16px;
-  margin-right: 24px;
-  margin-left: 80px;
+}
+
+.footer-placeholder {
+  border: 1px solid #fff;
+  border-radius: 4px;
+  width: 264px;
+  height: 40px;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
 }
 
 .footer-btn {
@@ -668,9 +673,6 @@ a {
   text-align: center;
   color: #2e2f42;
   margin-bottom: 16px;
-  margin-top: 34px;
-  width: 360px;
-  height: 24px;
 }
 
 .checkbox {
